@@ -1,6 +1,6 @@
-# eVestigia
+**# eVestigia**
 
-### Plataforma de portafolios de aprendizaje electrónico con editor visual por bloques, capa social, ciclos de Lesson Study, analíticas formativas (heurística) a para el profesorado y asistentes de IA opcionales (locales con Ollama, no desplegados aún). Toda la aplicación vive en un único archivo app.py (Python + Flask + SQLite), pensada para ser fácil de desplegar y de adaptar.
+Plataforma de portafolios de aprendizaje electrónico con editor visual por bloques, capa social, ciclos de Lesson Study, analíticas formativas (heurística) a para el profesorado y asistentes de IA opcionales (locales con Ollama, no desplegados aún). Toda la aplicación vive en un único archivo app.py (Python + Flask + SQLite), pensada para ser fácil de desplegar y de adaptar.
 
 **Software libre y de código abierto bajo Licencia MIT (ver LICENSE).**
 
